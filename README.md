@@ -55,3 +55,12 @@ Uses Python standard library only — `shutil`, `os`, `pathlib`. No pip install 
 ---
 
 *Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #14*
+
+## Install
+
+```bash
+pip install manzi-file-organizer
+file-organizer --help
+```
+
+Prebuilt wheels and sdists are attached to every GitHub Release. `publish.yml` ships the package to PyPI via Trusted Publishing (no API token).
